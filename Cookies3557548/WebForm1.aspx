@@ -34,6 +34,7 @@
             <asp:ListItem>NIKE</asp:ListItem>
             <asp:ListItem>NEW BALANCE</asp:ListItem>
             <asp:ListItem>CONVERSE</asp:ListItem>
+            <asp:ListItem>ADIDAS</asp:ListItem>
         </asp:DropDownList>
         <br />
         <asp:Label ID="Label4" runat="server" Text="Product"></asp:Label>
